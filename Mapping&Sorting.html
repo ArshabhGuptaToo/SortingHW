@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Sorting and Mapping Arrays</h2>
+        <p id="original"></p>
+        <p id="asc"></p>
+        <p id="des"></p>
+        <script>
+            var array = [10, 24, 3, 5, 12];
+            document.getElementById("original").innerHTML = "Original: " + array;
+            function Ascending()
+            {
+                array.sort(function(a, b){return a - b});
+                document.getElementById("asc").innerHTML = "Ascending: " + array;
+            }
+            function Descending()
+            {
+                array.sort(function(a, b){return b - a});
+                document.getElementById("des").innerHTML = "Descending: " + array;
+            }
+            var asc_array = array.map(Ascending);
+            var des_array = array.map(Descending);
+        </script>
+    </body>
+</html>
